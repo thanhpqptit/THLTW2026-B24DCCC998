@@ -20,7 +20,7 @@ const LapTrinhWeb04 = () => {
 
 	return (
 		<>
-			<h1>Lập trình web 04</h1>
+			<h1>Bài thực hành 02</h1>
 			<Button
 				style={{
 					marginBottom: 8,
